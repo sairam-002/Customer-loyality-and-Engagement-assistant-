@@ -1,2 +1,1 @@
-# TEAM-NEXUS-HCL-TECH-HACKATHON
-Group project
+Built a full-stack AI-powered Customer Loyalty & Engagement Platform using FastAPI, Streamlit, SQLite, Qdrant and LLM APIs. I developed the backend, customer segmentation, churn identification, personalised offer recommendations and AI-generated messages. The biggest challenge was ensuring reliable AI outputs with limited resources. I addressed this through modular architecture, prompt optimisation and output validation, delivering a functional end-to-end MVP.
