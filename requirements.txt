@@ -1,0 +1,27 @@
+# Backend
+fastapi
+uvicorn
+pydantic
+python-multipart
+
+# Frontend
+streamlit
+plotly
+
+# Data Processing
+pandas
+numpy
+
+# API Communication
+requests
+httpx
+openai
+
+# Environment Variables
+python-dotenv
+
+# Synthetic Data Generation
+faker
+
+# Testing
+pytest

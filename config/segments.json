@@ -1,0 +1,41 @@
+
+{
+  "policy_version": "1.0",
+
+  "primary_priority": [
+    "PAYMENT_REMINDER",
+    "DORMANT",
+    "DECLINING_ACTIVITY",
+    "LOYALTY_CANDIDATE",
+    "CONSISTENT",
+    "LOW_ENGAGEMENT"
+  ],
+
+  "confidence_note": "Confidence represents evidence completeness, not ML probability.",
+
+  "definitions": {
+    "CONSISTENT": {
+      "min_events_30d": 10,
+      "min_activity_ratio": 0.8,
+      "min_on_time_rate": 0.9,
+      "requires_no_overdue": true
+    },
+
+    "LOYALTY_CANDIDATE": {
+      "min_tenure_months": 12,
+      "min_points": 600,
+      "min_events_30d": 12,
+      "min_on_time_rate": 0.9
+    },
+
+    "DECLINING_ACTIVITY": {
+      "min_events_previous_30d": 8,
+      "min_events_30d": 1,
+      "max_activity_ratio": 0.5
+    },
+
+    "DORMANT": {
+      "min_days_since_last_activity": 45
+    }
+  }
+}

@@ -1,0 +1,38 @@
+
+{
+  "CONSISTENT": {
+    "strategy": "APPRECIATION",
+    "tone": "warm and grateful",
+    "objective": "Thank the customer for continued engagement"
+  },
+
+  "LOYALTY_CANDIDATE": {
+    "strategy": "LOYALTY_REWARD",
+    "tone": "appreciative and celebratory",
+    "objective": "Recognize loyalty and recommend an eligible approved reward"
+  },
+
+  "DECLINING_ACTIVITY": {
+    "strategy": "RE_ENGAGEMENT",
+    "tone": "friendly and encouraging",
+    "objective": "Encourage the customer to become more active"
+  },
+
+  "DORMANT": {
+    "strategy": "WIN_BACK",
+    "tone": "gentle and welcoming",
+    "objective": "Encourage the customer to return"
+  },
+
+  "PAYMENT_REMINDER": {
+    "strategy": "BILL_REMINDER",
+    "tone": "polite and professional",
+    "objective": "Remind the customer about a verified overdue payment"
+  },
+
+  "LOW_ENGAGEMENT": {
+    "strategy": "ENGAGEMENT",
+    "tone": "friendly and informative",
+    "objective": "Encourage customer engagement"
+  }
+}
